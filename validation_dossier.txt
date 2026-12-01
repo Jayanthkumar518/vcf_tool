@@ -1,0 +1,44 @@
+====================================================================
+VARIANTSCOPE ANALYTICAL VALIDATION & CONCORDANCE DOSSIER
+Generated (UTC): 2026-12-01T07:10:28.800109+00:00
+====================================================================
+
+[Blinded De-Novo ACMG Inference (CLNSIG Stripped)]
+  Benchmark Variants : 20 (+ multiallelic/missing-GT edge case -> 21 total sites parsed)
+  Confusion Matrix   : TP=10 | FP=0 | TN=10 | FN=0
+  Sensitivity/Recall : 100.00%
+  Specificity        : 100.00%
+  Precision (PPV)    : 100.00%
+  F1-Score           : 100.00%
+  Overall Accuracy   : 100.00%
+
+[ClinVar-Annotated Concordance]
+  Benchmark Variants : 20 (+ multiallelic/missing-GT edge case -> 21 total sites parsed)
+  Confusion Matrix   : TP=10 | FP=0 | TN=10 | FN=0
+  Sensitivity/Recall : 100.00%
+  Specificity        : 100.00%
+  Precision (PPV)    : 100.00%
+  F1-Score           : 100.00%
+  Overall Accuracy   : 100.00%
+
+[Blinded Per-Variant Audit]
+  TP | BRCA1  | chr17:43124027 AG>A    | AF=1e-05   | Truth=Pathogenic -> Predicted=Pathogenic
+  TP | BRCA2  | chr13:32339652 GT>G    | AF=1e-05   | Truth=Pathogenic -> Predicted=Pathogenic
+  TP | TP53   | chr17:7675088 C>T      | AF=1e-05   | Truth=Pathogenic -> Predicted=Likely Pathogenic
+  TP | BRAF   | chr7:140753336 A>T     | AF=2e-05   | Truth=Pathogenic -> Predicted=Likely Pathogenic
+  TP | KRAS   | chr12:25245350 C>T     | AF=3e-05   | Truth=Pathogenic -> Predicted=Likely Pathogenic
+  TP | MLH1   | chr3:37025749 G>A      | AF=1e-05   | Truth=Pathogenic -> Predicted=Pathogenic
+  TP | APC    | chr5:112839514 C>T     | AF=1e-05   | Truth=Pathogenic -> Predicted=Pathogenic
+  TP | PTEN   | chr10:87933147 C>T     | AF=1e-05   | Truth=Pathogenic -> Predicted=Pathogenic
+  TP | RB1    | chr13:48367512 G>A     | AF=1e-05   | Truth=Pathogenic -> Predicted=Pathogenic
+  TP | CFTR   | chr7:117559590 ATCT>A  | AF=0.0004  | Truth=Pathogenic -> Predicted=Likely Pathogenic
+  TN | BRCA1  | chr17:43091434 A>G     | AF=0.32    | Truth=Benign     -> Predicted=Benign
+  TN | TP53   | chr17:7676154 G>C      | AF=0.41    | Truth=Benign     -> Predicted=Benign
+  TN | EGFR   | chr7:55174772 G>A      | AF=0.44    | Truth=Benign     -> Predicted=Benign
+  TN | DPYD   | chr1:97450065 T>C      | AF=0.19    | Truth=Benign     -> Predicted=Benign
+  TN | APOE   | chr19:44908684 T>C     | AF=0.15    | Truth=Benign     -> Predicted=Benign
+  TN | BRCA2  | chr13:32332592 A>C     | AF=0.28    | Truth=Benign     -> Predicted=Benign
+  TN | MLH1   | chr3:37012077 A>G      | AF=0.31    | Truth=Benign     -> Predicted=Benign
+  TN | KRAS   | chr12:25227343 T>C     | AF=0.22    | Truth=Benign     -> Predicted=Benign
+  TN | APC    | chr5:112840254 G>A     | AF=0.39    | Truth=Benign     -> Predicted=Benign
+  TN | PTEN   | chr10:87957915 T>C     | AF=0.46    | Truth=Benign     -> Predicted=Benign

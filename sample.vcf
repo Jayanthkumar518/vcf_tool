@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##source=SDP_VCF_Analyzer
+##reference=GRCh38
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	100	rs123	A	G	60	PASS	.
+chr1	250	rs456	C	T	45	PASS	.
+chr2	500	rs789	G	A	99	PASS	.
+chr3	750	.	AT	A	30	PASS	.
+chrX	1200	rs101	T	C	50	PASS	.

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local Databases & Backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.bak
+*.db-journal
+
+# Uploaded VCF Storage
+storage/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# React / Vite Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw sequencing & training datasets
+SRR*.vcf
+*.csv
+
+
+# Raw sequencing & large datasets
+SRR*.vcf
+*.vcf.gz
+*.csv
+clinvar.vcf.gz
+SRR6853987.vcf

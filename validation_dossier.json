@@ -1,0 +1,406 @@
+{
+  "generated_at_utc": "2026-12-01T07:10:28.800109+00:00",
+  "pipeline": "VariantScope Clinical Genomics & VCF Engine",
+  "blinded_benchmark": {
+    "mode": "Blinded De-Novo ACMG Inference (CLNSIG Stripped)",
+    "total_benchmark_variants": 20,
+    "edge_case_total_sites_parsed": 21,
+    "ti_tv_ratio": 3.75,
+    "confusion_matrix": {
+      "TP": 10,
+      "FP": 0,
+      "TN": 10,
+      "FN": 0
+    },
+    "metrics": {
+      "sensitivity_recall": 1.0,
+      "specificity": 1.0,
+      "precision_ppv": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    },
+    "variant_breakdown": [
+      {
+        "locus": "chr17:43124027 AG>A",
+        "rsid": "rs80357914",
+        "gene": "BRCA1",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr13:32339652 GT>G",
+        "rsid": "rs80359550",
+        "gene": "BRCA2",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr17:7675088 C>T",
+        "rsid": "rs28934576",
+        "gene": "TP53",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Likely Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr7:140753336 A>T",
+        "rsid": "rs113488022",
+        "gene": "BRAF",
+        "af": 2e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Likely Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr12:25245350 C>T",
+        "rsid": "rs121913529",
+        "gene": "KRAS",
+        "af": 3e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Likely Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr3:37025749 G>A",
+        "rsid": "rs63750447",
+        "gene": "MLH1",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr5:112839514 C>T",
+        "rsid": "rs121913332",
+        "gene": "APC",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr10:87933147 C>T",
+        "rsid": "rs121909219",
+        "gene": "PTEN",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr13:48367512 G>A",
+        "rsid": "rs121913300",
+        "gene": "RB1",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr7:117559590 ATCT>A",
+        "rsid": "rs113993960",
+        "gene": "CFTR",
+        "af": 0.0004,
+        "truth": "Pathogenic",
+        "predicted_tier": "Likely Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr17:43091434 A>G",
+        "rsid": "rs1799966",
+        "gene": "BRCA1",
+        "af": 0.32,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr17:7676154 G>C",
+        "rsid": "rs1042522",
+        "gene": "TP53",
+        "af": 0.41,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr7:55174772 G>A",
+        "rsid": "rs1050171",
+        "gene": "EGFR",
+        "af": 0.44,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr1:97450065 T>C",
+        "rsid": "rs1801159",
+        "gene": "DPYD",
+        "af": 0.19,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr19:44908684 T>C",
+        "rsid": "rs429358",
+        "gene": "APOE",
+        "af": 0.15,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr13:32332592 A>C",
+        "rsid": "rs144848",
+        "gene": "BRCA2",
+        "af": 0.28,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr3:37012077 A>G",
+        "rsid": "rs1799977",
+        "gene": "MLH1",
+        "af": 0.31,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr12:25227343 T>C",
+        "rsid": "rs1137282",
+        "gene": "KRAS",
+        "af": 0.22,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr5:112840254 G>A",
+        "rsid": "rs41115",
+        "gene": "APC",
+        "af": 0.39,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr10:87957915 T>C",
+        "rsid": "rs701848",
+        "gene": "PTEN",
+        "af": 0.46,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      }
+    ]
+  },
+  "annotated_concordance": {
+    "mode": "ClinVar-Annotated Concordance",
+    "total_benchmark_variants": 20,
+    "edge_case_total_sites_parsed": 21,
+    "ti_tv_ratio": 3.75,
+    "confusion_matrix": {
+      "TP": 10,
+      "FP": 0,
+      "TN": 10,
+      "FN": 0
+    },
+    "metrics": {
+      "sensitivity_recall": 1.0,
+      "specificity": 1.0,
+      "precision_ppv": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    },
+    "variant_breakdown": [
+      {
+        "locus": "chr17:43124027 AG>A",
+        "rsid": "rs80357914",
+        "gene": "BRCA1",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr13:32339652 GT>G",
+        "rsid": "rs80359550",
+        "gene": "BRCA2",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr17:7675088 C>T",
+        "rsid": "rs28934576",
+        "gene": "TP53",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr7:140753336 A>T",
+        "rsid": "rs113488022",
+        "gene": "BRAF",
+        "af": 2e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr12:25245350 C>T",
+        "rsid": "rs121913529",
+        "gene": "KRAS",
+        "af": 3e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr3:37025749 G>A",
+        "rsid": "rs63750447",
+        "gene": "MLH1",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr5:112839514 C>T",
+        "rsid": "rs121913332",
+        "gene": "APC",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr10:87933147 C>T",
+        "rsid": "rs121909219",
+        "gene": "PTEN",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr13:48367512 G>A",
+        "rsid": "rs121913300",
+        "gene": "RB1",
+        "af": 1e-05,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr7:117559590 ATCT>A",
+        "rsid": "rs113993960",
+        "gene": "CFTR",
+        "af": 0.0004,
+        "truth": "Pathogenic",
+        "predicted_tier": "Pathogenic",
+        "outcome": "TP"
+      },
+      {
+        "locus": "chr17:43091434 A>G",
+        "rsid": "rs1799966",
+        "gene": "BRCA1",
+        "af": 0.32,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr17:7676154 G>C",
+        "rsid": "rs1042522",
+        "gene": "TP53",
+        "af": 0.41,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr7:55174772 G>A",
+        "rsid": "rs1050171",
+        "gene": "EGFR",
+        "af": 0.44,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr1:97450065 T>C",
+        "rsid": "rs1801159",
+        "gene": "DPYD",
+        "af": 0.19,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr19:44908684 T>C",
+        "rsid": "rs429358",
+        "gene": "APOE",
+        "af": 0.15,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr13:32332592 A>C",
+        "rsid": "rs144848",
+        "gene": "BRCA2",
+        "af": 0.28,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr3:37012077 A>G",
+        "rsid": "rs1799977",
+        "gene": "MLH1",
+        "af": 0.31,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr12:25227343 T>C",
+        "rsid": "rs1137282",
+        "gene": "KRAS",
+        "af": 0.22,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr5:112840254 G>A",
+        "rsid": "rs41115",
+        "gene": "APC",
+        "af": 0.39,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      },
+      {
+        "locus": "chr10:87957915 T>C",
+        "rsid": "rs701848",
+        "gene": "PTEN",
+        "af": 0.46,
+        "truth": "Benign",
+        "predicted_tier": "Benign",
+        "outcome": "TN"
+      }
+    ]
+  }
+}
